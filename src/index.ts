@@ -10,7 +10,7 @@ async function startServer() {
   await initDB();
   loadExpress(app);
 
-  app.listen(config.port, () => {
+  app.listen(config.port, '0.0.0.0', () => {
     console.log(`
       ################################################
       🛡️  Book Service listening on port: ${config.port} 🛡️
